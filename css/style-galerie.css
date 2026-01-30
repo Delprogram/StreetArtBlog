@@ -1,0 +1,259 @@
+.slide { 
+    width: 15.75rem;
+}
+
+#section1 img { 
+    margin-top: 1rem;
+}
+
+#section1 { 
+    margin-top: 5rem;
+}
+
+#section2 { 
+    margin-top: 2.5rem;
+    padding-bottom: 2rem;
+}
+
+#section2 article i { 
+    margin: 2rem auto;
+    margin-bottom: 1rem;
+    width: 100%;
+}
+
+#section2 article h2 { 
+    font-size: var(--titre-rubrique-size);
+    color: var(--bleu-fonce)!important;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+#section2 article ul { 
+    padding-left: 0rem;
+    margin-bottom: 2rem;
+}
+
+#section2 article:first-child ul { 
+    width: 100%;
+}
+
+#section2 article:last-child ul { 
+    height: 55%;
+    overflow-y: auto; 
+    overflow-x: hidden;
+    scrollbar-width: thin;  
+    scrollbar-color: var(--bleu-turquoise) #ededed;
+}
+
+#section2 article:first-child ul li { 
+    width: 100%;
+    white-space: nowrap; 
+    overflow: hidden; 
+    text-overflow: ellipsis;
+}
+
+#section2 article:last-child ul li {
+    margin-right: 1rem; 
+}
+
+#section2 article ul li { 
+    margin-top: 1rem;
+    list-style: none;
+}
+
+#section2 article ul li:before { 
+    margin-right: 1rem;
+    padding-bottom: 1rem;
+    font-family: "Font Awesome 6 Free";
+    font-weight: bold;
+}
+
+#section2 article:first-child ul li:before { 
+    color: var(--rose);
+    font-size: 1rem;
+    content: "\f100";
+}
+
+#section2 article:first-child i { 
+    color: var(--rose);
+}
+
+#section2 article:last-child ul li:before { 
+    color: var(--bleu-turquoise);
+    font-size: 1.2rem;
+    content: "\f00c";
+}
+
+#section2 article:last-child { 
+    height: 29.54rem;
+    overflow: hidden;
+}
+
+/* VERSION TABLETTE */
+@media screen and (min-width: 780px) {
+    #section1 {
+        height: 243.75rem;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(12, 1fr);
+        gap: .8rem;
+    }
+
+    #section1 > * {
+        overflow: hidden;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        margin: 0;
+    }
+
+    .img1 {
+        grid-area: 2 / 2 / 3 / 3;
+    }
+
+    .img2 {
+        grid-area: 1 / 2 / 2 / 3;
+    }
+
+    .img3 {
+        grid-area: 1 / 1 / 3 / 2;
+    }
+
+    .img4 {
+        grid-area: 3 / 2 / 4 / 3;
+    }
+
+    .img5 {
+        grid-area: 3 / 1 / 5 / 2;
+    }
+
+    .img6 {
+        grid-area: 4 / 2 / 6 / 3;
+    }
+
+    .img7 {
+        grid-area: 6 / 2 / 8 / 3;
+    }
+
+    .img8 {
+        grid-area: 5 / 1 / 6 / 2;
+    }
+
+    .img9 {
+        grid-area: 6 / 1 / 7 / 2;
+    }
+
+    .img10 {
+        grid-area: 7 / 1 / 8 / 2;
+    }
+
+    .img11 {
+        grid-area: 8 / 1 / 10 / 2;
+    }
+
+    .img12 {
+        grid-area: 8 / 2 / 9 / 3;
+    }
+
+    .img13 {
+        grid-area: 10 / 1 / 11 / 2;
+    }
+
+    .img14 {
+        grid-area: 11 / 2 / 12 / 3;
+    }
+
+    .img15 {
+        grid-area: 9 / 2 / 11 / 3;
+    }
+
+    .img16 {
+        grid-area: 11 / 1 / 13 / 2;
+    }
+
+    .img17 {
+        grid-area: 12 / 2 / 13 / 3;
+    }
+
+}
+
+/* VERSION DESKTOP */
+@media screen and (min-width: 980px) {
+    #section1 {
+        margin-top: 0rem;
+        height: 100rem;
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: repeat(6, 1fr);
+        gap: .8rem;
+        margin-bottom: 4rem;
+    }
+
+    .img1 {
+        grid-area: 1 / 3 / 2 / 4;
+    }
+
+    .img2 {
+        grid-area: 1 / 2 / 2 / 3;
+    }
+
+    .img3 {
+        grid-area: 1 / 1 / 3 / 2;
+    }
+
+    .img4 {
+        grid-area: 2 / 2 / 3 / 3;
+    }
+
+    .img5 {
+        grid-area: 1 / 4 / 3 / 5;
+    }
+
+    .img6 {
+        grid-area: 2 / 3 / 4 / 4;
+    }
+
+    .img7 {
+        grid-area: 3 / 4 / 5 / 5;
+    }
+
+    .img8 {
+        grid-area: 3 / 1 / 4 / 2;
+    }
+
+    .img9 {
+        grid-area: 3 / 2 / 4 / 3;
+    }
+
+    .img10 {
+        grid-area: 4 / 1 / 5 / 2;
+    }
+
+    .img11 {
+        grid-area: 4 / 2 / 6 / 3;
+    }
+
+    .img12 {
+        grid-area: 4 / 3 / 5 / 4;
+    }
+
+    .img13 {
+        grid-area: 5 / 3 / 6 / 4;
+    }
+
+    .img14 {
+        grid-area: 6 / 2 / 7 / 3;
+    }
+
+    .img15 {
+        grid-area: 5 / 1 / 7 / 2;
+    }
+
+    .img16 {
+        grid-area: 5 / 4 / 7 / 5;
+    }
+
+    .img17 {
+        grid-area: 6 / 3 / 7 / 4;
+    }
+}
+
